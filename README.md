@@ -21,6 +21,20 @@ An Arabic, right-to-left educational quiz application for learning circles. Teac
 | Data | Cloudflare D1 / SQLite, prepared statements, SQL window functions |
 | Development | Wrangler, Node.js |
 
+## Screenshots
+
+### Student entry
+
+![Arabic student entry page](screenshots/home.png)
+
+### Teacher dashboard
+
+![Quiz creation dashboard](screenshots/admin.png)
+
+### Quiz interface
+
+![Timed multiple-choice quiz](screenshots/quiz.png)
+
 ## Architecture
 
 ```mermaid
